@@ -1,5 +1,6 @@
 # Human Endocannabinoidome (eCBome) Multi-Omic Discovery Pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25099840.svg)](https://doi.org/10.5281/zenodo.25099840)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](#license)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20Manuscript-CC%20BY%204.0-lightgrey.svg)](#license)
 

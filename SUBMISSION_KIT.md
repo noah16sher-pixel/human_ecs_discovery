@@ -31,7 +31,7 @@ Standard single-cell ligand–receptor inference frameworks are restricted to pe
 
 ## 3. Code & Data Availability Statement
 
-All reproducible Python pipeline scripts, curated gene manifests, derived Parquet/CSV summary tables, control/permutation benchmarks, rejected hypothesis logs, and publication figures are publicly archived at `https://github.com/noah16sher-pixel/human_ecs_discovery` (Zenodo archive DOI: `[ZENODO_DOI_PENDING]`). Underlying source cohorts remain openly accessible via CZ CELLxGENE Census (`2025-11-08`), Open Targets Platform (`26.12.0`), and GTEx Portal (`gtex_v8`).
+All reproducible Python pipeline scripts, curated gene manifests, derived Parquet/CSV summary tables, control/permutation benchmarks, rejected hypothesis logs, and publication figures are publicly archived at `https://github.com/noah16sher-pixel/human_ecs_discovery` (Zenodo archive DOI: `10.5281/zenodo.25099840`, `https://doi.org/10.5281/zenodo.25099840`). Underlying source cohorts remain openly accessible via CZ CELLxGENE Census (`2025-11-08`), Open Targets Platform (`26.12.0`), and GTEx Portal (`gtex_v8`).
 
 ---
 

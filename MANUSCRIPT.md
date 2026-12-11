@@ -129,7 +129,7 @@ Full protein-coding matrices (`18,462` genes) were streamed via contiguous `slic
 The author declares no competing interests. All analyses exclusively re-use de-identified, publicly accessible human genomic and transcriptomic datasets (`CZ CELLxGENE Census`, `Open Targets Platform`, `GTEx v8`).
 
 ### Code & Data Availability
-All reproducible pipeline scripts, pinned manifests, intermediate summary tables, verification logs, and manuscript figures (`figures/fig1`–`fig4`) are archived publicly on GitHub (`https://github.com/noah16sher-pixel/human_ecs_discovery`) and Zenodo (`[ZENODO_DOI_PENDING]`):
+All reproducible pipeline scripts, pinned manifests, intermediate summary tables, verification logs, and manuscript figures (`figures/fig1`–`fig4`) are archived publicly on GitHub (`https://github.com/noah16sher-pixel/human_ecs_discovery`) and Zenodo ([`10.5281/zenodo.25099840`](https://doi.org/10.5281/zenodo.25099840)):
 - Pipeline scripts: `scripts/01_verify_apis_and_census.py` through `scripts/07_generate_paper_figures.py`
 - Benchmarks & rejections: `VALIDATION_BENCHMARKS.md`, `FALSIFIED_HYPOTHESES.md`
 - Detailed candidate dossiers & wet-lab protocols: `NOVEL_DISCOVERIES.md`

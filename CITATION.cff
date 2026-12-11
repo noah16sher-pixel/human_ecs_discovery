@@ -20,6 +20,7 @@ keywords:
   - GDPD1
 license: "MIT"
 repository-code: "https://github.com/noah16sher-pixel/human_ecs_discovery"
-version: "1.0.0"
+doi: "10.5281/zenodo.25099840"
+version: "1.0.2"
 date-released: "2026-12-11"
 abstract: "Four-gate quantitative computational discovery atlas integrating 2,889,386 primary human single cells (11 organ systems), 281 spatial Visium tissue sections, L2G-audited Open Targets/GTEx human genetics, and donor-deduplicated partial Spearman networks to identify uncharacterized human endocannabinoidome partners and circuits."
