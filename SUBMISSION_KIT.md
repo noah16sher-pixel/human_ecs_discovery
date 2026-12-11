@@ -31,7 +31,7 @@ Standard single-cell ligand–receptor inference frameworks are restricted to pe
 
 ## 3. Code & Data Availability Statement
 
-All reproducible Python pipeline scripts, curated gene manifests, derived Parquet/CSV summary tables, control/permutation benchmarks, rejected hypothesis logs, and publication figures are publicly archived at `[GITHUB_REPO_URL]` (Zenodo archive DOI: `[ZENODO_DOI_PENDING]`). Underlying source cohorts remain openly accessible via CZ CELLxGENE Census (`2025-11-08`), Open Targets Platform (`26.12.0`), and GTEx Portal (`gtex_v8`).
+All reproducible Python pipeline scripts, curated gene manifests, derived Parquet/CSV summary tables, control/permutation benchmarks, rejected hypothesis logs, and publication figures are publicly archived at `https://github.com/noah16sher-pixel/human_ecs_discovery` (Zenodo archive DOI: `[ZENODO_DOI_PENDING]`). Underlying source cohorts remain openly accessible via CZ CELLxGENE Census (`2025-11-08`), Open Targets Platform (`26.12.0`), and GTEx Portal (`gtex_v8`).
 
 ---
 
@@ -56,7 +56,7 @@ Please find enclosed our manuscript, *"A Multi-Omic Atlas of the Human Endocanna
 
 Conventional single-cell cell–cell communication pipelines focus exclusively on protein ligand–receptor pairs, leaving bioactive lipid signaling largely unmapped across human organs, while murine knockouts fail to capture human regulatory variation or primate-specific genes such as *FAAH2*. Using strict donor-level permutation calibration (0/900 false positives), locus-to-gene (L2G) causal filtering (eliminating 902 LD-hitchhiking and trans-pQTL artifacts), and donor-deduplicated partial Spearman networks across 2.89 million primary human cells, 281 spatial Visium sections, and Open Targets/GTEx human genetics, we construct an eleven-organ human eCBome atlas and nominate prioritized, experimentally falsifiable hypotheses—including *NAPEPLD*–*GRAMD2B*, *DAGLB*–*ABCC4* (*MRP4*), *ABHD12*–*C1orf115*, *GDPD1* (*GDE4*) ether-phospholipid/glycemic pleiotropy, and a renal podocyte-to-proximal-tubule paracrine circuit.
 
-All reproducible code, summary data tables, negative-control benchmarks, rejected hypotheses, and wet-lab falsification protocols are openly available (`[GITHUB_REPO_URL]`), and AI tooling assistance (Gemini 4 Hydrogen) is transparently disclosed. This manuscript has not been published elsewhere and is not under review at another journal. Thank you for your time and consideration.
+All reproducible code, summary data tables, negative-control benchmarks, rejected hypotheses, and wet-lab falsification protocols are openly available (`https://github.com/noah16sher-pixel/human_ecs_discovery`), and AI tooling assistance (Gemini 4 Hydrogen) is transparently disclosed. This manuscript has not been published elsewhere and is not under review at another journal. Thank you for your time and consideration.
 
 Sincerely,  
 **Noah Jared Sherman**  
