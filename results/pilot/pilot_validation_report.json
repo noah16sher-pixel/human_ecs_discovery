@@ -1,0 +1,173 @@
+{
+  "census_version": "2025-11-08",
+  "positive_controls_sc": [
+    {
+      "name": "Brain_Neuron_CNR1",
+      "gene": "CNR1",
+      "pattern": "neuron",
+      "n_fg": 63,
+      "n_bg": 307,
+      "mean_fg": 0.6191598379371639,
+      "mean_bg": 0.19684179634848317,
+      "mean_within_donor_delta": 0.17337940419887607,
+      "p_value": 2.704953727693553e-14
+    },
+    {
+      "name": "Brain_Neuron_DAGLA",
+      "gene": "DAGLA",
+      "pattern": "neuron",
+      "n_fg": 63,
+      "n_bg": 307,
+      "mean_fg": 0.07530647643719972,
+      "mean_bg": 0.053265415874013566,
+      "mean_within_donor_delta": 0.013483918104212036,
+      "p_value": 0.0001380403160998615
+    },
+    {
+      "name": "Brain_Microglia_ABHD12",
+      "gene": "ABHD12",
+      "pattern": "microglial",
+      "n_fg": 32,
+      "n_bg": 555,
+      "mean_fg": 0.49367539502186686,
+      "mean_bg": 0.24274772168878403,
+      "mean_within_donor_delta": 0.22243768722542517,
+      "p_value": 2.604695987190687e-08
+    },
+    {
+      "name": "Brain_Microglia_DAGLB",
+      "gene": "DAGLB",
+      "pattern": "microglial",
+      "n_fg": 32,
+      "n_bg": 555,
+      "mean_fg": 0.43847955206499295,
+      "mean_bg": 0.08349029139177151,
+      "mean_within_donor_delta": 0.31993998800163237,
+      "p_value": 1.49428260449857e-10
+    },
+    {
+      "name": "SmallIntestine_Enteroendocrine_GPR119",
+      "gene": "GPR119",
+      "pattern": "enteroendocrine",
+      "n_fg": 5,
+      "n_bg": 652,
+      "status": "INSUFFICIENT_N"
+    },
+    {
+      "name": "SmallIntestine_Enterocyte_FAAH",
+      "gene": "FAAH",
+      "pattern": "enterocyte",
+      "n_fg": 11,
+      "n_bg": 648,
+      "mean_fg": 0.15277287413763121,
+      "mean_bg": 0.01603338410616798,
+      "mean_within_donor_delta": 0.03454336212540385,
+      "p_value": 0.010029585641809923
+    },
+    {
+      "name": "SmallIntestine_Enterocyte_CES2",
+      "gene": "CES2",
+      "pattern": "enterocyte",
+      "n_fg": 11,
+      "n_bg": 648,
+      "mean_fg": 2.126512533317313,
+      "mean_bg": 0.11277945865275492,
+      "mean_within_donor_delta": 1.0066831714135167,
+      "p_value": 2.817279947196188e-06
+    },
+    {
+      "name": "Liver_Hepatocyte_FAAH",
+      "gene": "FAAH",
+      "pattern": "hepatocyte",
+      "n_fg": 45,
+      "n_bg": 272,
+      "mean_fg": 0.1469176632609037,
+      "mean_bg": 0.03137156374547154,
+      "mean_within_donor_delta": 0.007774169008564588,
+      "p_value": 0.10321668415131177
+    },
+    {
+      "name": "Liver_Hepatocyte_FAAH2",
+      "gene": "FAAH2",
+      "pattern": "hepatocyte",
+      "n_fg": 45,
+      "n_bg": 272,
+      "mean_fg": 0.03004416625795803,
+      "mean_bg": 0.00552438185365071,
+      "mean_within_donor_delta": 0.0024371082728688646,
+      "p_value": 0.11880781614480315
+    },
+    {
+      "name": "Liver_Hepatocyte_CES1",
+      "gene": "CES1",
+      "pattern": "hepatocyte",
+      "n_fg": 45,
+      "n_bg": 272,
+      "mean_fg": 1.934912348802551,
+      "mean_bg": 0.8520937023422634,
+      "mean_within_donor_delta": 0.056791973497762875,
+      "p_value": 0.008001800987393573
+    },
+    {
+      "name": "Liver_Macrophage_ABHD12",
+      "gene": "ABHD12",
+      "pattern": "macrophage|Kupffer",
+      "n_fg": 20,
+      "n_bg": 359,
+      "mean_fg": 0.15019026838749602,
+      "mean_bg": 0.0607872355829237,
+      "mean_within_donor_delta": 0.03501516083289383,
+      "p_value": 0.019359277986101014
+    },
+    {
+      "name": "Liver_Macrophage_ALOX5",
+      "gene": "ALOX5",
+      "pattern": "macrophage|Kupffer",
+      "n_fg": 20,
+      "n_bg": 359,
+      "mean_fg": 0.22813718312209538,
+      "mean_bg": 0.06397735044606499,
+      "mean_within_donor_delta": -0.0434228634168833,
+      "p_value": 0.9997797844203297
+    }
+  ],
+  "negative_controls_sc": {
+    "Liver_Hepatocyte_HBB_neg": {
+      "gene": "HBB",
+      "pattern": "hepatocyte",
+      "n_fg": 45,
+      "n_bg": 272,
+      "mean_fg": 0.5103151738397383,
+      "mean_bg": 0.9652271755958812,
+      "mean_within_donor_delta": -0.2091212775104304,
+      "p_value": 0.9726148032709062
+    },
+    "Brain_Neuron_HBB_neg": {
+      "gene": "HBB",
+      "pattern": "neuron",
+      "n_fg": 63,
+      "n_bg": 307,
+      "mean_fg": 0.026674967963465707,
+      "mean_bg": 0.041423220286615374,
+      "mean_within_donor_delta": -0.016493431996275145,
+      "p_value": 0.9998896549226145
+    },
+    "Liver_Permutation_Control": {
+      "n_permutations": 425,
+      "target_cell_type": "centrilobular region hepatocyte",
+      "false_positives_fdr_0_05": 0,
+      "nominal_p_lt_0_05_rate": 0.0376,
+      "median_perm_p": 0.3504,
+      "passed": true
+    },
+    "Colon_Permutation_Control": {
+      "n_permutations": 475,
+      "target_cell_type": "goblet cell",
+      "false_positives_fdr_0_05": 0,
+      "nominal_p_lt_0_05_rate": 0.0821,
+      "median_perm_p": 0.3852,
+      "passed": false
+    }
+  },
+  "elapsed_sec": 3.66
+}

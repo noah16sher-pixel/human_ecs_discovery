@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, pipeline tables, or manuscript in your research, please cite it using these metadata."
+type: software
+title: "A Multi-Omic Atlas of the Human Endocannabinoidome Across Eleven Organ Systems Reveals Uncharacterized Lipid Transporters, Membrane Contact Bridges, and Beyond-Rodent Genetic Circuits"
+authors:
+  - family-names: "Sherman"
+    given-names: "Noah Jared"
+    email: "noah.sherman@icloud.com"
+    orcid: "https://orcid.org/0009-0008-4993-1232"
+keywords:
+  - endocannabinoidome
+  - endocannabinoid system
+  - single-cell RNA-seq
+  - spatial transcriptomics
+  - Open Targets
+  - colocalization
+  - GRAMD2B
+  - ABCC4
+  - C1orf115
+  - GDPD1
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-11"
+abstract: "Four-gate quantitative computational discovery atlas integrating 2,889,386 primary human single cells (11 organ systems), 281 spatial Visium tissue sections, L2G-audited Open Targets/GTEx human genetics, and donor-deduplicated partial Spearman networks to identify uncharacterized human endocannabinoidome partners and circuits."

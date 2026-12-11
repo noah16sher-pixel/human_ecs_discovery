@@ -1,0 +1,16 @@
+partner_gene,ensembl_id,lof_oe,mouse_phenotypes,ot_disease_count,top_genetic_diseases
+ABCC4,ENSG00000125257,0.6054999828338623,17,325,mental disorder(0.52); placental retention(0.45); cataract(0.45); trauma complication(0.45)
+GPR155,ENSG00000163328,0.6981199979782104,0,80,sign or symptom(0.44); atrial fibrillation(0.37); cirrhosis of liver(0.33); self-injurious ideation(0.30)
+SLC22A23,ENSG00000137266,0.4262799918651581,0,103,intelligence(0.71); attention deficit-hyperactivity disorder(0.49); autism spectrum disorder(0.49); refractive error(0.49)
+SLC38A10,ENSG00000157637,0.6546900272369385,39,66,response to xenobiotic stimulus(0.19)
+SLC45A4,ENSG00000022567,0.5023300051689148,12,85,Abnormality of the skeletal system(0.66); hypothyroidism(0.55); diabetes mellitus(0.51); refractive error(0.50)
+C1orf115,ENSG00000162817,1.120300054550171,0,79,Hodgkins lymphoma(0.36); Abnormality of the skeletal system(0.15)
+RAB12,ENSG00000206418,0.38762998580932617,0,100,stroke disorder(0.45); corneal neovascularization(0.44); placental abruption(0.41); cancer(0.36)
+VPS13D,ENSG00000048707,0.4048500061035156,4,129,autosomal recessive cerebellar ataxia-saccadic intrusion syndrome(0.91); hereditary disease(0.68); autosomal recessive cerebellar ataxia(0.56); Leigh syndrome(0.49)
+ABHD15,ENSG00000168792,0.9895899891853333,29,30,
+GRAMD2B,ENSG00000155324,0.6928600072860718,0,64,urolithiasis(0.46); alcohol drinking(0.46); type 2 diabetes mellitus(0.38); smoking initiation(0.39)
+GRAMD1C,ENSG00000178075,0.9101700186729431,17,119,gastritis(0.33); Abnormality of the skeletal system(0.15)
+FAM20B,ENSG00000116199,0.5255100131034851,9,82,Alzheimer disease(0.45); systemic lupus erythematosus(0.31); connective tissue disorder(0.31); Allergy(0.28)
+ACOT7,ENSG00000097021,0.2981500029563904,0,142,alcohol drinking(0.27); stroke disorder(0.20); diabetic ketoacidosis(0.16)
+PNPLA6,ENSG00000032444,0.6830199956893921,32,166,hereditary spastic paraplegia 39(0.90); ataxia-hypogonadism-choroidal dystrophy syndrome(0.90); trichomegaly-retina pigmentary degeneration-dwarfism syndrome(0.86); Laurence-Moon syndrome(0.79)
+SLCO3A1,ENSG00000176463,0.42778998613357544,0,129,refractive error(0.74); insomnia(0.67); obesity disorder(0.61); restless legs syndrome(0.58)

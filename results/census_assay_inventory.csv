@@ -1,0 +1,38 @@
+assay,n_cells,n_datasets,n_tissues
+10x 3' v3,59240701,402,60
+10x 3' v2,14567898,143,45
+10x 5' v2,5590454,27,20
+10x 5' v1,4688066,53,24
+sci-RNA-seq3,4229065,2,15
+10x multiome,2441082,20,8
+10x 5' transcription profiling,1802991,8,14
+ScaleBio single cell RNA sequencing,692774,2,1
+10x 3' transcription profiling,658932,3,3
+Drop-seq,646386,9,6
+microwell-seq,625175,2,37
+BD Rhapsody Whole Transcriptome Analysis,267393,7,5
+Seq-Well,137955,3,4
+TruDrop,133507,3,3
+Smart-seq2,112429,11,30
+10x gene expression flex,101856,5,8
+BD Rhapsody Targeted mRNA,96145,3,2
+SPLiT-seq,75555,2,1
+10x 3' v1,73921,7,6
+MARS-seq,70146,2,2
+inDrop,63871,2,2
+GEXSCOPE technology,58981,1,1
+Smart-seq v4,49417,1,1
+Seq-Well S3,37299,3,3
+mCT-seq,37121,1,1
+particle-templated instant partition sequencing,23250,3,1
+CEL-seq2,21162,5,5
+HIVE CLX Single-Cell RNAseq Solution,15500,2,1
+Asteria scRNA-seq kit,7882,2,1
+Parse Evercode Whole Transcriptome v2,7750,1,1
+SORT-seq,5820,1,2
+STRT-seq,4693,1,1
+modified STRT-seq,1971,1,1
+Smart-seq3,1669,1,1
+Quartz-seq,1441,1,1
+CEL-seq,796,1,1
+Smart-seq,172,1,1

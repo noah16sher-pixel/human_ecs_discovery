@@ -1,0 +1,107 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{float}
+
+\title{\textbf{A Multi-Omic Atlas of the Human Endocannabinoidome Across Eleven Organ Systems Reveals Uncharacterized Lipid Transporters, Membrane Contact Bridges, and Beyond-Rodent Genetic Circuits}}
+\author{Noah Jared Sherman\thanks{Independent Researcher (ORCID: \href{https://orcid.org/0009-0008-4993-1232}{0009-0008-4993-1232}). Corresponding author: \texttt{noah.sherman@icloud.com}. AI Research Assistant: Gemini 4 Hydrogen (disclosed in Methods and Author Contributions \& AI Assistance Disclosure).}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Standard single-cell ligand--receptor inference frameworks are restricted to peptide and protein interactions, leaving bioactive lipid signaling networks largely unmapped in human tissues. Furthermore, translational endocannabinoid research relies heavily on rodent knockouts that diverge from human physiology---lacking primate-specific enzymes such as \textit{FAAH2} and omitting human cis-regulatory variation. Here we present an integrated, four-gate quantitative computational discovery framework across a curated 61-gene human endocannabinoidome (eCBome) manifest spanning all 11 major human organ systems, generating prioritized, experimentally falsifiable hypotheses. First, streaming 2,889,386 primary human cells (113 studies, 1,016 donors, 7,785 donor--cell-type pseudobulks) and 612,054 spatial Visium spots (281 tissue sections, 163 donors) from CZ CELLxGENE Census (\texttt{2025-11-08}), we construct a cell-type-resolved map of lipid ``Sender--Receiver'' circuits, identifying 423 suspension-consistent circuits and 6 strict within-dataset disease rewiring shifts (FDR $< 0.05$) while eliminating 84 sparsity-confounded false positives. Second, querying Open Targets Platform (\texttt{26.12.0}; 8,605 credible sets, 55,761 colocalizations) and GTEx v8 (25,198 cis-eQTLs across 60 genes), we perform causal Locus-to-Gene (L2G) deconvolution across 5,082 colocalized GWAS credible sets, isolating 887 Rank-1 L2G causal gene--trait pairs across 49 genes while rejecting 902 linkage-disequilibrium (LD) hitchhiking or \textit{trans}-pQTL artifacts. Third, computing donor-deduplicated, covariate-residualized partial Spearman networks across 420,680 cells (18,462 protein-coding genes) in six human lineages across five organs, we uncover 528 replicated transporter, orphan GPCR, hydrolase, and scaffolding partners. Combining these three engines with alias-aware PubMed, NCBI PMC full-text, and Europe PMC literature auditing yields five primary candidate human discoveries---led by hepatocyte/microglial \textit{NAPEPLD}/\textit{ABHD12}--\textit{GRAMD2B} (\texttt{Tdark}) membrane-contact coupling, brain \textit{DAGLB}--\textit{ABCC4} (\textit{MRP4}) efflux coupling extending validated \textit{DAGLB}--HDL/ApoA1 genetics, conserved brain--gut \textit{ABHD12}--\textit{C1orf115} (\textit{RDD1}) trafficking, \textit{GDPD1} (\textit{GDE4}) cis-regulatory unification of ether-phospholipids (\textit{O-16:0/20:4}), \textit{HbA1c}, and leukocyte counts ($H_4 = 0.93$--$1.00$), and a human renal podocyte NAE-to-proximal-tubule \textit{TRPV1}/\textit{PPARA} paracrine circuit---plus three high-priority secondary candidates (\textit{ABHD12}--\textit{SLC45A4}, \textit{FAAH}--\textit{SLC38A10}, \textit{ABHD6}--\textit{GPR155}/\textit{LYCHOS}), each paired with an explicit wet-lab falsification protocol.
+\end{abstract}
+
+\section{Introduction}
+The endocannabinoid system (ECS) and its extended lipid-mediator network---the endocannabinoidome (eCBome)---orchestrate metabolic homeostasis, synaptic plasticity, vascular tone, epithelial barrier integrity, and immune resolution through short-lived lipid messengers including 2-arachidonoylglycerol (2-AG), $N$-arachidonoylethanolamine (anandamide, AEA), and congeneric $N$-acylethanolamines (NAEs). Unlike secreted cytokines or neuropeptides, lipid mediators are not directly encoded in mRNA; their local paracrine tone is governed by the kinetic balance between cell-type-restricted biosynthetic enzymes (\textit{DAGLA}, \textit{DAGLB}, \textit{NAPEPLD}, \textit{ABHD4}, \textit{GDE1}, \textit{GDPD1}, \textit{PTPN22}, \textit{PLA2G4E}), catabolic sinks (\textit{MGLL}, \textit{FAAH}, \textit{FAAH2}, \textit{NAAA}, \textit{ABHD6}, \textit{ABHD12}, \textit{CES1}, \textit{CES2}), oxidative shunts (\textit{PTGS2}, \textit{ALOX15}, \textit{CYP2J2}), intracellular chaperones (\textit{FABP1/3/4/5/7}, \textit{SCP2}), and downstream canonical (\textit{CNR1}, \textit{CNR2}), extended GPCR (\textit{GPR55}, \textit{GPR18}, \textit{GPR119}, \textit{GPR3/6/12}, \textit{HTR1A}), ionotropic (\textit{TRPV1--4}, \textit{TRPA1}, \textit{TRPM8}), and nuclear (\textit{PPARA/D/G}) receptors.
+
+Translational endocannabinoid biology faces two structural gaps: (1) mainstream single-cell communication algorithms rely on protein--protein ligand--receptor databases and miss lipid circuits, and (2) murine knockouts diverge from human biology (lacking primate-specific \textit{FAAH2} and missing human cis-regulatory variation). Conversely, naive mining of single-cell atlases and colocalization tables is vulnerable to library-depth confounding, zero-inflation skewness, dissociation vs.\ nuclear-RNA biases, and LD hitchhiking. To address both limitations, we built a four-gate discovery pipeline integrating three quantitative engines across all 11 human organ systems.
+
+\section{Results}
+
+\subsection{Control Calibration and Permutation Benchmarking}
+We curated 61 human eCBome genes and 8 negative control genes (\textit{ACTB}, \textit{GAPDH}, \textit{B2M}, \textit{RPLP0}, \textit{TBP}, \textit{HPRT1}, \textit{HBB}, \textit{HBA1}), all uniquely mapped in CZ CELLxGENE Census (\texttt{2025-11-08}). Pilot permutation testing across liver and colon exposed severe false-positive inflation in unpaired cross-dataset Mann--Whitney $U$ tests (288/500 false positives at BH FDR $< 0.05$ in colon) and paired within-donor Wilcoxon signed-rank tests (50/425 false positives due to zero-inflated asymmetry). Replacing both with within-(\texttt{dataset\_id}, \texttt{donor\_id}) centered one-sample $t$-tests eliminated permutation inflation (\textbf{0/425} liver and \textbf{0/475} colon false positives at BH FDR $< 0.05$; Fig.~\ref{fig:fig4}A). Canonical human ECS positive controls passed cleanly, including brain neuronal \textit{CNR1} ($p = 2.70 \times 10^{-14}$) and \textit{DAGLA} ($p = 1.38 \times 10^{-4}$), microglial \textit{ABHD12} ($p = 2.60 \times 10^{-8}$) and \textit{DAGLB} ($p = 1.49 \times 10^{-10}$), enterocyte \textit{CES2} ($p = 2.82 \times 10^{-6}$) and \textit{FAAH} ($p = 0.010$), and hepatocyte \textit{CES1} ($p = 0.0080$), while negative erythroid control \textit{HBB} remained null ($p = 0.973$--$0.9999$).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_11organ_circuits_spatial.pdf}
+\caption{\textbf{Eleven-organ single-cell and spatial atlas of the human endocannabinoidome.} (A) Top cross-study-replicated ($q < 0.05$, $\ge 2$ studies) and suspension-consistent Sender--Receiver circuits per organ system. (B) Strict-pass within-dataset matched disease rewiring shifts (FDR $< 0.05$, $|\Delta z| \ge 0.25$, detection $\ge 3\%$). (C) Spatial neighborhood co-localization across 281 human Visium sections (612,054 spots, 163 donors).}
+\label{fig:fig1}
+\end{figure}
+
+\subsection{Eleven-Organ Single-Cell Circuits, Disease Rewiring, and Spatial Co-Localization}
+Streaming 2,889,386 primary human cells across 113 studies and 1,016 donors (7,785 donor--cell-type pseudobulks) across all 11 organ systems yielded 475 cross-study-replicated healthy circuits, of which 423 passed \texttt{cell} vs.\ \texttt{nucleus} suspension consistency (52 rejected; Fig.~\ref{fig:fig1}A). Testing 4,216 disease-versus-normal contrasts across 68 disease states identified 114 nominal hits ($q < 0.05$), of which 84 were rejected as cross-dataset zero-inflation artifacts ($< 3\%$ detection). Six strict within-dataset matched rewiring shifts survived all filters (Fig.~\ref{fig:fig1}B): upregulation of arterial endothelial net NAE synthesis in Alzheimer's disease brain ($\Delta z = +0.381, q = 0.021$), goblet-cell \textit{TRPA1} loss in tubular adenoma ($\Delta z = -0.732, q = 0.027$) and hyperplastic polyp ($\Delta z = -1.727, q = 0.035$), COVID-19 chaperone upregulation in intestinal secretory cells ($+0.679, q = 0.028$) and non-classical monocytes ($+0.494, q = 0.034$), and ciliated-cell \textit{TRPV4} elevation in respiratory failure donors within the digestive-system Census cohort subset ($+1.529, q = 0.045$, $n=5$ vs.\ $14$). Spatial analysis across 281 human Visium sections (5,416 tests; Fig.~\ref{fig:fig1}C) confirmed strong physical co-localization in skin (\textit{NAE\_synth}--\textit{TRPV3} $\bar{z} = +8.30$, 25/25 sections; \textit{NAE\_synth}--\textit{PPARA} $\bar{z} = +3.68$, 24/25 sections), gut (\textit{NAE\_synth}--\textit{PPARG} $\bar{z} = +2.28$, 33 sections), lung (\textit{NAE\_synth}--\textit{TRPV1} $\bar{z} = +2.05$, 27 sections), heart (\textit{NAE\_synth}--\textit{PPARA} $\bar{z} = +1.96$, 70 sections), and kidney (\textit{2AG\_synth}/\textit{NAE\_synth}--\textit{TRPV2}/\textit{TRPV4} $\bar{z} = +1.26$ to $+1.85$, 81--88\% positive across 16 sections).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_causal_genetics_l2g_audit.pdf}
+\caption{\textbf{L2G deconvolution of human eCBome genetic colocalizations and divergence from rodent knockouts.} (A) Self-L2G score vs.\ top locus L2G score across colocalized gene--trait pairs ($H_4 \ge 0.80$), separating Rank-1 causal genes from LD-hitchhiking and \textit{trans}-pQTL rejections. (B) IMPC/Open Targets mouse knockout phenotype counts vs.\ human Rank-1 L2G colocalized traits.}
+\label{fig:fig2}
+\end{figure}
+
+\subsection{Causal Genetics \& L2G Deconvolution}
+Open Targets \texttt{26.12.0}~\cite{opentargets2025} (8,605 credible sets, 55,761 colocalizations) and GTEx \texttt{gtex\_v8}~\cite{gtex2020} (25,198 cis-eQTLs across 60 genes and 46 tissues) yielded 1,904 unique gene--trait colocalizations ($H_4 \ge 0.80$) across 55 genes. Batch L2G auditing across 5,082 colocalized GWAS credible sets rejected 902 LD-hitchhiking or \textit{trans}-pQTL signals (e.g., \textit{GPR18}/\textit{UBAC2}--\textit{GPR183} in Crohn's disease, \textit{ABHD6}/\textit{FLNB} in glaucoma, \textit{GDE1}/\textit{GPRC5B} in MASLD, and \textit{SLC27A4}/\textit{HABP2} \textit{trans}-pQTLs). Removing non-causal intervals left 887 Rank-1 L2G causal colocalizations across 49 eCBome genes (Fig.~\ref{fig:fig2}A). Comparing human Rank-1 L2G trait counts against recorded murine phenotypes (Fig.~\ref{fig:fig2}B) highlighted rich human causal genetics in genes with 0--2 mouse phenotypes: \textit{DAGLB} (0 mouse phenotypes; 95 Rank-1 traits, validating the prior eQTL--GWAS link of \textit{rs1880118}/\textit{DAGLB} to HDL-C~\cite{zhou2018} while generalizing Rank-1 L2G causality across HDL/ApoA1 and ulcerative colitis), \textit{ABHD6}, \textit{GDPD1}, \textit{GPR6}, \textit{ABHD12B}, and primate-specific \textit{FAAH2}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_engine3_partner_network.pdf}
+\caption{\textbf{De novo cross-organ partial-correlation discovery of uncharacterized eCBome partners.} (A) Donor-deduplicated partial Spearman $r$ vs.\ $-\log_{10}(\min q)$ across 528 replicated candidate partner pairs colored by Pharos TDL. (B) Cross-lineage conservation across six human cell lineages.}
+\label{fig:fig3}
+\end{figure}
+
+\subsection{De Novo Partial-Correlation Partner Discovery \& Ranked Four-Gate Discoveries}
+Across 420,680 cells (18,462 protein-coding genes) in six human lineages across five organs, donor-deduplicated partial Spearman analysis recovered 7,925 significant edges ($q < 0.01$, $|r| \ge 0.35$) and 528 multi-study-replicated candidate partner pairs (Fig.~\ref{fig:fig3}A--B), including 8 directionally consistent multi-lineage pairs with zero prior STRING v12 interactions with ECS baits. Alias-aware literature auditing across PubMed, NCBI PMC, and Europe PMC (Fig.~\ref{fig:fig4}B) elevated five primary computational discoveries (Table~\ref{tab:discoveries}) plus three secondary candidates (\textit{ABHD12}--\textit{SLC45A4}, \textit{FAAH}--\textit{SLC38A10}, \textit{ABHD6}--\textit{GPR155}/\textit{LYCHOS}).
+
+\begin{table}[H]
+\centering
+\caption{Calibrated four-gate computational human endocannabinoidome hypotheses.}
+\label{tab:discoveries}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clllll@{}}
+\toprule
+\textbf{Rank} & \textbf{Discovery} & \textbf{Engines} & \textbf{Key Evidence} & \textbf{Literature Status} & \textbf{Falsification Assay} \\
+\midrule
+1 & \textit{NAPEPLD}--\textit{GRAMD2B} (\texttt{Tdark}) & E3+E2+E1 & $r=0.69$, $q=3.1\times 10^{-3}$, 4/4 liver & 0 / 1 / 1 (pure novelty) & ER--PM NAPE/NAE conversion \\
+2 & \textit{DAGLB}--\textit{ABCC4} (\textit{MRP4}) + HDL/ApoA1 & E3+E2+E1 & $r=0.59$ (7 brain); $H_4=1.00$ & 0/0/0 (\textit{MRP4}); HDL cited & MK-571 2-AG \& ApoA1 efflux \\
+3 & \textit{ABHD12}--\textit{C1orf115} (\texttt{Tdark}) & E3+E2 & $r=0.53$, $q=5.7\times 10^{-4}$ (brain+gut) & 0 / 1 / 1 (\textit{ABCB1}/\textit{ABCA1} cited) & Surface \textit{ABHD12} \& lysoPS \\
+4 & \textit{GDPD1} (\textit{GDE4}) Cis-QTL Pleiotropy & E2+E1 & $H_4=1.00$, L2G=$0.67$, 16 eQTL tissues & 0 / 0--2 / 1 (builds on \textit{GDE4}) & LC-MS/MS $O$-16:0/20:4 flux \\
+5 & Podocyte NAE $\to$ PCT \textit{TRPV1}/\textit{PPARA} & E1+Sp+E2 & Score $3.64$, FDR=$1.6\times 10^{-4}$ & 0 / 0 / 2 (human circuit new) & Podocyte--HK-2 \textit{LEI-401} FAO \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_validation_and_novelty_funnel.pdf}
+\caption{\textbf{Control calibration and automated literature novelty verification.} (A) Within-donor centered one-sample $t$-test significance across canonical positive controls and \textit{HBB} negative controls (0/900 permutation FDR false positives). (B) Automated PubMed, NCBI PMC full-text, and Europe PMC paper counts for calibrated Ranks \#1--\#5 vs.\ rejected signals and canonical benchmarks.}
+\label{fig:fig4}
+\end{figure}
+
+\section{Discussion and Methods}
+By combining enzyme-minus-sink lipid Sender--Receiver modeling with L2G-deconvolved human genetics and donor-deduplicated co-expression networks across CZ CELLxGENE Census~\cite{census2025}, Open Targets Platform~\cite{opentargets2025}, and GTEx v8~\cite{gtex2020}, we map peripheral and central human eCBome biology beyond rodent knockouts. All candidate mechanisms reported here represent high-stringency computational hypotheses awaiting wet-lab perturbation; we explicitly distinguish unmapped co-expression axes (\textit{GRAMD2B}, \textit{ABCC4}, \textit{C1orf115}, \textit{SLC45A4}, \textit{SLC38A10}, \textit{GPR155}) from prior biochemical/GWAS foundations (\textit{DAGLB}--HDL-C~\cite{zhou2018}; \textit{in vitro} \textit{GDE4} enzymology~\cite{tsuboi2015,kitakaze2021}; plasma lipidome GWAS~\cite{cadby2022,karjalainen2024}; and \textit{C1orf115}--\textit{ABCB1}/\textit{ABCA1} trafficking~\cite{kang2025}). Key technical limitations include droplet scRNA-seq dropout in low-copy GPCRs (\textit{GPR119}, \textit{GPR6}), motivating our $\ge 3\%$ detection floor, and Visium spot diameter ($55\,\mu\text{m}$), motivating single-cell spatial follow-up. Full algorithmic details, reproducible pipeline scripts, summary CSV/Parquet tables, control benchmarks (\texttt{VALIDATION\_BENCHMARKS.md}), rejected hypotheses (\texttt{FALSIFIED\_HYPOTHESES.md}), and detailed wet-lab protocols (\texttt{NOVEL\_DISCOVERIES.md}) are archived at \texttt{[GITHUB\_REPO\_URL]} (Zenodo DOI: \texttt{[ZENODO\_DOI\_PENDING]}).
+
+\section*{Author Contributions, AI Assistance Disclosure \& Declarations}
+\textbf{Author Contributions:} Noah Jared Sherman (ORCID: \href{https://orcid.org/0009-0008-4993-1232}{0009-0008-4993-1232}; \texttt{noah.sherman@icloud.com}) conceived, directed, critically reviewed, verified quantitative claims and literature citations, and takes full responsibility for the study and final manuscript.\\
+\textbf{AI Assistance \& Computational Methods Disclosure:} Under the author's supervision, the AI research assistant \textbf{Gemini 4 Hydrogen} assisted with Python pipeline scripting, cloud streaming (CZ CELLxGENE Census \texttt{2025-11-08}), API querying (Open Targets \texttt{26.12.0}, GTEx \texttt{gtex\_v8}, PubMed, CrossRef, Europe PMC), statistical permutation calibration, figure preparation, and LaTeX/Markdown manuscript drafting. No experimental wet-lab data were synthesized by AI, all reported statistics were programmatically audited against output files in \texttt{results/}, and the human author reviewed and approved all claims. Consistent with ICMJE/COPE guidelines, AI tooling is transparently disclosed here rather than listed on the academic author byline.\\
+\textbf{Competing Interests \& Ethics:} The author declares no competing interests. This study exclusively re-analyzes de-identified, publicly accessible human datasets.
+
+\begin{thebibliography}{9}
+\bibitem{zhou2018} Zhou D, et al. (2018). A novel variant associated with HDL-C levels by modifying \textit{DAGLB} expression levels: An annotation-based genome-wide association study. \textit{European Journal of Human Genetics}, doi:10.1038/s41431-018-0108-4 (PMID: 29476167).
+\bibitem{kang2025} Kang, Jin, Cheng, et al. (2025). \textit{C1orf115} interacts with clathrin adaptors to undergo endocytosis and induces \textit{ABCA1} to promote enteric cholesterol efflux. \textit{Cellular and Molecular Life Sciences}, doi:10.1007/s00018-025-05590-3 (PMCID: PMC11763198).
+\bibitem{tsuboi2015} Tsuboi K, Okamoto Y, Rahman IA, et al. (2015). Glycerophosphodiesterase \textit{GDE4} as a novel lysophospholipase D: a possible involvement in bioactive \textit{N}-acylethanolamine biosynthesis. \textit{Biochimica et Biophysica Acta}, doi:10.1016/j.bbalip.2015.01.002 (PMID: 25596343).
+\bibitem{kitakaze2021} Kitakaze K, Tsuboi K, Tsuda M, et al. (2021). Development of a selective fluorescence-based enzyme assay for glycerophosphodiesterase family members \textit{GDE4} and \textit{GDE7}. \textit{Journal of Lipid Research}, doi:10.1016/j.jlr.2021.100141 (PMID: 34673020).
+\bibitem{cadby2022} Cadby G, Giles C, Melton PE, et al. (2022). Comprehensive genetic analysis of the human lipidome identifies loci associated with lipid homeostasis with links to coronary artery disease. \textit{Nature Communications}, doi:10.1038/s41467-022-30875-7 (PMID: 35668104).
+\bibitem{karjalainen2024} Karjalainen MK, Karthikeyan S, Oliver-Williams C, et al. (2024). Genome-wide characterization of circulating metabolic biomarkers. \textit{Nature}, doi:10.1038/s41586-024-07148-y (PMID: 38448586).
+\bibitem{census2025} CZI Cell Science Program, Abdulla S, Aevermann B, et al. (2025). CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data. \textit{Nucleic Acids Research}, doi:10.1093/nar/gkae1142 (PMID: 39607691; LTS release \texttt{2025-11-08}).
+\bibitem{opentargets2025} Buniello A, Suveges D, Cruz-Castillo C, et al. (2025). Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery. \textit{Nucleic Acids Research}, doi:10.1093/nar/gkae1128 (PMID: 39657122; release \texttt{26.12.0}).
+\bibitem{gtex2020} GTEx Consortium (2020). The GTEx Consortium atlas of genetic regulatory effects across human tissues. \textit{Science}, doi:10.1126/science.aaz1776 (PMID: 32913098; \texttt{gtex\_v8}).
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,62 @@
+symbol,axis,n_mouse_phenotypes,gtex_n_eqtl_tissues,gtex_top_eqtl_tissue,n_coloc_traits_h4_80,top_coloc_trait,e1_replicated_rec_organs,e1_disease_rewiring_hits,e3_replicated_partner_count
+PPARG,nuclear_receptor,50,12.0,Brain_Cerebellar_Hemisphere,210,serum gamma-glutamyl transferase measurement,9,7,0
+DAGLB,2ag_synthesis,0,3.0,Thyroid,129,high density lipoprotein cholesterol measurement,0,0,95
+GDPD3,nae_synthesis,3,17.0,Thyroid,111,diastolic blood pressure,0,0,0
+CD36,lipid_transport,50,9.0,Heart_Left_Ventricle,108,Red cell distribution width,0,0,0
+PPARD,nuclear_receptor,50,10.0,Cells_Cultured_fibroblasts,96,eosinophil count,0,0,0
+ABHD12,mag_clearance,12,1.0,Heart_Left_Ventricle,83,triglyceride measurement,0,0,166
+PNPLA2,lipid_mobilization,50,10.0,Brain_Cortex,82,BMI-adjusted waist circumference,0,0,0
+PPARA,nuclear_receptor,41,7.0,Skin_Sun_Exposed_Lower_leg,78,amount of C-C motif chemokine 27 (human) in blood,8,4,0
+ABHD6,mag_clearance,1,2.0,Thyroid,61,aspartate aminotransferase to alanine aminotransferase ratio,0,0,33
+ALOX5,lox_shunt,22,2.0,Thyroid,57,erythrocyte volume,0,0,0
+CYP4F2,cyp_shunt,11,2.0,Skin_Not_Sun_Exposed_Suprapubic,57,free cholesterol in small HDL measurement,0,0,0
+MGLL,mag_clearance,0,4.0,Esophagus_Mucosa,54,smoking initiation,0,0,50
+INPP5D,nae_synthesis,50,8.0,Nerve_Tibial,49,eosinophil count,0,0,0
+CES2,mag_clearance,32,6.0,Esophagus_Mucosa,49,body height,0,0,0
+SLC27A4,lipid_transport,47,5.0,Esophagus_Mucosa,48,amount of PC4 and SFRS1-interacting protein in blood,0,0,0
+FAAH,nae_clearance,5,3.0,Thyroid,44,neutrophil count,0,0,39
+PLCB1,2ag_synthesis,38,14.0,Whole_Blood,44,erythrocyte volume,0,0,0
+PTPN22,nae_synthesis,50,10.0,Brain_Cerebellum,40,"chromosome, telomeric region length",0,0,0
+DAGLA,2ag_synthesis,16,13.0,Brain_Cerebellum,39,platelet volume,0,0,11
+NAAA,nae_clearance,6,2.0,Heart_Left_Ventricle,32,alcohol drinking; urolithiasis,0,0,34
+TRPV4,trp_channel,46,6.0,Thyroid,31,amount of C-C motif chemokine 2,5,8,0
+FABP1,lipid_chaperone,6,10.0,Brain_Nucleus_accumbens_basal_ganglia,29,bilirubin measurement,0,0,0
+GPR18,extended_gpcr,0,9.0,Whole_Blood,27,Crohn disease,7,11,0
+SCP2,lipid_chaperone,23,2.0,Thyroid,26,body mass index,0,0,0
+FABP3,lipid_chaperone,28,2.0,Thyroid,25,creatine kinase measurement,0,0,0
+FABP4,lipid_chaperone,7,7.0,Spleen,24,ribosome maturation protein SBDS amount,0,0,0
+CNR2,canonical_cb,1,7.0,Spleen,22,free cholesterol measurement,4,7,0
+FABP5,lipid_chaperone,0,5.0,Adipose_Subcutaneous,22,platelet count,0,0,0
+GDE1,nae_synthesis,0,3.0,Skin_Not_Sun_Exposed_Suprapubic,21,insomnia,0,0,80
+GDPD1,nae_synthesis,0,16.0,Whole_Blood,21,HbA1c measurement,0,0,0
+FAAH2,nae_clearance,0,1.0,Heart_Left_Ventricle,19,platelet crit,0,0,9
+ALOX15,lox_shunt,0,5.0,Heart_Left_Ventricle,19,eosinophil count,0,0,0
+ALOX12,lox_shunt,0,12.0,Artery_Tibial,17,platelet volume,0,0,0
+NAPEPLD,nae_synthesis,0,3.0,Thyroid,13,HbA1c measurement,0,0,4
+GPR3,extended_gpcr,9,7.0,Brain_Hypothalamus,13,sitting height measurement,0,0,0
+CES1,mag_clearance,50,4.0,Thyroid,13,low density lipoprotein cholesterol measurement,0,0,0
+PLAAT3,nae_synthesis,42,13.0,Thyroid,12,heart rate,0,0,0
+TRPV2,trp_channel,0,11.0,Esophagus_Gastroesophageal_Junction,9,hemoglobin A1 measurement,7,1,0
+TRPV1,trp_channel,40,17.0,Artery_Tibial,9,tax1-binding protein 3 measurement,6,2,0
+PTGS2,cox_shunt,50,6.0,Testis,9,glomerular filtration rate,0,0,0
+CYP2J2,cyp_shunt,6,19.0,Prostate,9,non-autoimmune hemolytic anemia,0,0,0
+ABHD4,nae_synthesis,0,14.0,Muscle_Skeletal,7,diastolic blood pressure,0,0,7
+PLCB4,2ag_synthesis,32,6.0,Artery_Tibial,7,body height,0,0,0
+PLAAT1,nae_synthesis,23,6.0,Skin_Not_Sun_Exposed_Suprapubic,7,alcohol drinking; stroke disorder,0,0,0
+ABHD12B,mag_clearance,1,11.0,Esophagus_Mucosa,6,sodium measurement,0,0,0
+GPR12,extended_gpcr,14,12.0,Brain_Anterior_cingulate_cortex_BA24,3,body mass index,0,0,0
+CNR1,canonical_cb,35,6.0,Whole_Blood,2,amount of BCL2/adenovirus E1B 19 kDa protein-interacting protein 3-like in blood serum,7,14,0
+GPR55,extended_gpcr,0,15.0,Brain_Frontal_Cortex_BA9,2,serine-rich single-pass membrane protein 1 measurement,4,15,0
+HTR1A,extended_gpcr,13,1.0,Brain_Cortex,2,response to stimulus; platelet quantity,0,8,0
+PLAAT5,nae_synthesis,0,17.0,Adipose_Subcutaneous,2,glycocholenate sulfate measurement,0,0,0
+TRPV3,trp_channel,16,12.0,Skin_Not_Sun_Exposed_Suprapubic,1,serum alanine aminotransferase amount,5,2,0
+TRPA1,trp_channel,21,2.0,Testis,1,gut microbiome measurement; allergen exposure measurement,2,17,0
+GPR6,extended_gpcr,2,,,1,cystatin C measurement,0,0,0
+PLAAT4,nae_synthesis,0,4.0,Brain_Anterior_cingulate_cortex_BA24,1,platelet count,0,0,0
+PTGS1,cox_shunt,32,20.0,Artery_Aorta,1,metabolite measurement,0,0,0
+GPR119,extended_gpcr,0,1.0,Testis,0,,0,2,0
+TRPM8,trp_channel,0,3.0,Testis,0,,0,0,0
+ABHD16A,2ag_synthesis,19,8.0,Esophagus_Mucosa,0,,0,0,0
+PLA2G4E,nae_synthesis,12,6.0,Heart_Atrial_Appendage,0,,0,0,0
+PLAAT2,nae_synthesis,0,9.0,Colon_Transverse,0,,0,0,0
+FABP7,lipid_chaperone,0,6.0,Muscle_Skeletal,0,,0,0,0

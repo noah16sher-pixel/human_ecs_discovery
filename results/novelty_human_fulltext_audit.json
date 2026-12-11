@@ -1,0 +1,392 @@
+[
+  {
+    "query_id": "01_NAPEPLD_GRAMD2B_human",
+    "terms": [
+      "NAPEPLD",
+      "GRAMD2B",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 1,
+    "pmc_titles": [
+      "PMC6287415: Elevated FAM3C promotes cell epithelial- mesenchymal transition and cell migration in gast"
+    ],
+    "europepmc_count": 1,
+    "europepmc_titles": [
+      "30584315: Elevated FAM3C promotes cell epithelial- mesenchymal transition and cell migration in gast"
+    ]
+  },
+  {
+    "query_id": "02_ABHD12_C1orf115_human",
+    "terms": [
+      "ABHD12",
+      "C1orf115",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 1,
+    "pmc_titles": [
+      "PMC10722205: Use of CRISPR-based screens to identify mechanisms of chemotherapy resistance."
+    ],
+    "europepmc_count": 1,
+    "europepmc_titles": [
+      "37029320: Use of CRISPR-based screens to identify mechanisms of chemotherapy resistance."
+    ]
+  },
+  {
+    "query_id": "03_FAAH_SLC38A10_human",
+    "terms": [
+      "FAAH",
+      "SLC38A10",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 2,
+    "pmc_titles": [
+      "PMC6576755: Integrating genome-wide association and eQTLs studies identifies the genes associated with",
+      "PMC6560109: A catalog of single nucleotide changes distinguishing modern humans from archaic hominins."
+    ],
+    "europepmc_count": 3,
+    "europepmc_titles": [
+      "31186485: A catalog of single nucleotide changes distinguishing modern humans from archaic hominins.",
+      "31206546: Integrating genome-wide association and eQTLs studies identifies the genes associated with",
+      "None: BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell rec"
+    ]
+  },
+  {
+    "query_id": "04_GDPD1_ether_phospholipid_human",
+    "terms": [
+      "GDPD1",
+      "ether phospholipid",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 2,
+    "pmc_titles": [
+      "PMC4126590: Glycerophosphodiester phosphodiesterase domain containing 5 (GDPD5) expression correlates ",
+      "PMC2931488: Distinct choline metabolic profiles are associated with differences in gene expression for"
+    ],
+    "europepmc_count": 1,
+    "europepmc_titles": [
+      "38262996: Selective autophagy in cancer: mechanisms, therapeutic implications, and future perspectiv"
+    ]
+  },
+  {
+    "query_id": "04b_GDPD1_plasmalogen_human",
+    "terms": [
+      "GDPD1",
+      "plasmalogen",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 0,
+    "pmc_titles": [],
+    "europepmc_count": 1,
+    "europepmc_titles": [
+      "35808102: Self-Assembled Nanoscale Materials for Neuronal Regeneration: A Focus on BDNF Protein and "
+    ]
+  },
+  {
+    "query_id": "05_DAGLB_apolipoproteinA1_human",
+    "terms": [
+      "DAGLB",
+      "apolipoprotein A1",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 2,
+    "pmc_titles": [
+      "PMC6214003: Lipid Identification and Transcriptional Analysis of Controlling Enzymes in Bovine Ovarian",
+      "PMC5457620: Genetic determinants of inherited susceptibility to hypercholesterolemia - a comprehensive"
+    ],
+    "europepmc_count": 2,
+    "europepmc_titles": [
+      "37954663: Effects of dietary supplementation with microencapsulated <i>Galla chinensis</i> tannins o",
+      "30347829: Lipid Identification and Transcriptional Analysis of Controlling Enzymes in Bovine Ovarian"
+    ]
+  },
+  {
+    "query_id": "05b_DAGLB_ABCC4_microglia",
+    "terms": [
+      "DAGLB",
+      "ABCC4",
+      "microglia"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 3,
+    "pmc_titles": [
+      "PMC13192958: Satellite microglia-like cells in human dorsal root ganglia and changes with diabetic neur",
+      "PMC10488017: Blood Proteome Profiling Reveals Biomarkers and Pathway Alterations in Fragile X PM at Ris",
+      "PMC10411578: Social defeat stress induces genome-wide 5mC and 5hmC alterations in the mouse brain."
+    ],
+    "europepmc_count": 3,
+    "europepmc_titles": [
+      "37228107: Social defeat stress induces genome-wide 5mC and 5hmC alterations in the mouse brain.",
+      "37686279: Blood Proteome Profiling Reveals Biomarkers and Pathway Alterations in Fragile X PM at Ris",
+      "PMC10576948: UEG Week 2023 Poster Presentations"
+    ]
+  },
+  {
+    "query_id": "06_ABHD6_GPR155_human",
+    "terms": [
+      "ABHD6",
+      "GPR155",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 5,
+    "pmc_titles": [
+      "PMC13722702: Metabolic reprogramming in macrophages: the central role of lipid metabolism in bone homeo",
+      "PMC10775894: Distinct microglial transcriptomic signatures within the hippocampus.",
+      "PMC4773048: \u03949-Tetrahydrocannabinol (\u03949-THC) Promotes Neuroimmune-Modulatory MicroRNA Profile in Stria",
+      "PMC3740285: More targets, more pathways and more clues for mutant p53.",
+      "PMC3526425: An integrative computational systems biology approach identifies differentially regulated "
+    ],
+    "europepmc_count": 5,
+    "europepmc_titles": [
+      "42963349: Metabolic reprogramming in macrophages: the central role of lipid metabolism in bone homeo",
+      "23817466: More targets, more pathways and more clues for mutant p53.",
+      "26607731: \u03949-Tetrahydrocannabinol (\u03949-THC) Promotes Neuroimmune-Modulatory MicroRNA Profile in Stria",
+      "23110343: An integrative computational systems biology approach identifies differentially regulated ",
+      "None: BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell rec"
+    ]
+  },
+  {
+    "query_id": "06b_ABHD6_aminotransferase_human",
+    "terms": [
+      "ABHD6",
+      "aminotransferase",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 56,
+    "pmc_titles": [
+      "PMC12588390: Abstracts from the 58(th) European Society of Human Genetics (ESHG) Conference: Hybrid Pos",
+      "PMC13706789: Hepato-Immune Crosstalk Underlies Antipsychotic-Associated Metabolic Dysregulation in Schi",
+      "PMC13685717: The Effect of Submaximal Doses of Semaglutide on the Expression of Microribonucleic Acid i",
+      "PMC13550056: Human Umbilical Cord Mesenchymal Stem Cells in Metabolic Dysfunction-associated Fatty Live",
+      "PMC13476560: Advanced analytical approaches for endocannabinoids and endocannabinoid-like substances: A"
+    ],
+    "europepmc_count": 39,
+    "europepmc_titles": [
+      "42941208: Hepato-Immune Crosstalk Underlies Antipsychotic-Associated Metabolic Dysregulation in Schi",
+      "41630598: Reduced triacylglycerols and lipid droplets are associated with resilience to Alzheimer's ",
+      "42821500: The Effect of Submaximal Doses of Semaglutide on the Expression of Microribonucleic Acid i",
+      "42461490: Human Umbilical Cord Mesenchymal Stem Cells in Metabolic Dysfunction-associated Fatty Live",
+      "40281607: Impact of monotherapy and combination therapy with glucagon-like peptide-1 receptor agonis"
+    ]
+  },
+  {
+    "query_id": "07_GPR6_cystatinC_human",
+    "terms": [
+      "GPR6",
+      "cystatin C",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 4,
+    "pmc_titles": [
+      "PMC13494238: International Union of Basic and Clinical Pharmacology. CXXII. Applying an objective evalu",
+      "PMC10995452: The role of online hemodiafiltration with endogenous reinfusion in the treatment of system",
+      "PMC9714399: ACNP 61(st) Annual Meeting: Poster Abstracts P271-P540.",
+      "PMC7115095: Transcriptomic profiling of microglia and astrocytes throughout aging."
+    ],
+    "europepmc_count": 2,
+    "europepmc_titles": [
+      "42269381: International Union of Basic and Clinical Pharmacology. CXXII. Applying an objective evalu",
+      "36456694: ACNP 61<sup>st</sup> Annual Meeting: Poster Abstracts P271-P540."
+    ]
+  },
+  {
+    "query_id": "08_ABHD12_SLC22A23_human",
+    "terms": [
+      "ABHD12",
+      "SLC22A23",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 3,
+    "pmc_titles": [
+      "PMC11622404: Exploring the Link between Premature Ovarian Insufficiency, Insomnia and Circadian Pathway",
+      "PMC10799395: Salidroside protects RGC from pyroptosis in diabetes-induced retinopathy associated with N",
+      "PMC8967306: A gene network of uterine luminal epithelium organizes mouse blastocyst implantation."
+    ],
+    "europepmc_count": 4,
+    "europepmc_titles": [
+      "39254468: Exploring the Link between Premature Ovarian Insufficiency, Insomnia and Circadian Pathway",
+      "38243268: Salidroside protects RGC from pyroptosis in diabetes-induced retinopathy associated with N",
+      "None: BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell rec",
+      "35386370: A gene network of uterine luminal epithelium organizes mouse blastocyst implantation."
+    ]
+  },
+  {
+    "query_id": "09_ABHD12_SLC45A4_human",
+    "terms": [
+      "ABHD12",
+      "SLC45A4",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 2,
+    "pmc_titles": [
+      "PMC12983607: Unraveling key genes and mitochondrial-related mechanisms of atherosclerosis severity: exp",
+      "PMC8967306: A gene network of uterine luminal epithelium organizes mouse blastocyst implantation."
+    ],
+    "europepmc_count": 3,
+    "europepmc_titles": [
+      "41663970: Unraveling key genes and mitochondrial-related mechanisms of atherosclerosis severity: exp",
+      "None: BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell rec",
+      "35386370: A gene network of uterine luminal epithelium organizes mouse blastocyst implantation."
+    ]
+  },
+  {
+    "query_id": "10_GDE1_ABHD15_human",
+    "terms": [
+      "GDE1",
+      "ABHD15",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 3,
+    "pmc_titles": [
+      "PMC12983607: Unraveling key genes and mitochondrial-related mechanisms of atherosclerosis severity: exp",
+      "PMC11314389: From Classical to Alternative Pathways of 2-Arachidonoylglycerol Synthesis: AlterAGs at th",
+      "PMC6607516: Identification of key genes involved in myocardial infarction."
+    ],
+    "europepmc_count": 4,
+    "europepmc_titles": [
+      "41663970: Unraveling key genes and mitochondrial-related mechanisms of atherosclerosis severity: exp",
+      "39125098: From Classical to Alternative Pathways of 2-Arachidonoylglycerol Synthesis: AlterAGs at th",
+      "31269974: Identification of key genes involved in myocardial infarction.",
+      "None: BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell rec"
+    ]
+  },
+  {
+    "query_id": "11_GDE1_FAM20B_human",
+    "terms": [
+      "GDE1",
+      "FAM20B",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 3,
+    "pmc_titles": [
+      "PMC13072421: Genes Involved in Lipid, Carbohydrate, and Protein Metabolism as Candidates Affecting Beef",
+      "PMC8967306: A gene network of uterine luminal epithelium organizes mouse blastocyst implantation.",
+      "PMC8288002: Invasion and rapid adaptation of guppies (Poecilia reticulata) across the Hawaiian Archipe"
+    ],
+    "europepmc_count": 2,
+    "europepmc_titles": [
+      "None: BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell rec",
+      "35386370: A gene network of uterine luminal epithelium organizes mouse blastocyst implantation."
+    ]
+  },
+  {
+    "query_id": "12_FAAH2_erythrocyte_human",
+    "terms": [
+      "FAAH2",
+      "erythrocyte",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 4,
+    "pmc_titles": [
+      "PMC13600778: Proteome of Human Scalp Hair Follicles.",
+      "PMC11627190: ACNP 63rd Annual Meeting: Poster Abstracts P609-P914.",
+      "PMC7054450: A Moderate Blast Exposure Results in Dysregulated Gene Network Activity Related to Cell De",
+      "PMC4741622: BCAT1 expression associates with ovarian cancer progression: possible implications in alte"
+    ],
+    "europepmc_count": 4,
+    "europepmc_titles": [
+      "42781238: Proteome of Human Scalp Hair Follicles.",
+      "32174881: A Moderate Blast Exposure Results in Dysregulated Gene Network Activity Related to Cell De",
+      "PMC11627190: ACNP 63rd Annual Meeting: Poster Abstracts P609-P914",
+      "35181845: SRI 2022: Scientific Abstracts."
+    ]
+  },
+  {
+    "query_id": "13_Podocyte_NAPEPLD_TRPV1",
+    "terms": [
+      "podocyte",
+      "NAPEPLD",
+      "TRPV1"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 0,
+    "pmc_titles": [],
+    "europepmc_count": 2,
+    "europepmc_titles": [
+      "34305821: Cannabinoid Receptor 1 Inhibition in Chronic Kidney Disease: A New Therapeutic Toolbox.",
+      "27100705: Anandamide and its metabolites: what are their roles in the kidney?"
+    ]
+  },
+  {
+    "query_id": "14_Skin_NAPEPLD_TRPV3",
+    "terms": [
+      "NAPEPLD",
+      "TRPV3",
+      "skin",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 6,
+    "pmc_titles": [
+      "PMC13649676: Integrated lipidomic and transcriptomic profiling of imiquimod-induced psoriasiform dermat",
+      "PMC11494806: The endocannabinoid system in bovine tissues: characterization of transcript abundance in ",
+      "PMC10441647: Goods and Bads of the Endocannabinoid System as a Therapeutic Target: Lessons Learned afte",
+      "PMC10648052: Imaging and Genetic Tools for the Investigation of the Endocannabinoid System in the CNS.",
+      "PMC9145865: Effects of Rare Phytocannabinoids on the Endocannabinoid System of Human Keratinocytes."
+    ],
+    "europepmc_count": 7,
+    "europepmc_titles": [
+      "41304852: Topical \u03b2-Caryophyllene for Dermatologic Disorders: Mechanisms, Human Evidence, and Clinic",
+      "36552866: Cannabinoid Compounds as a Pharmacotherapeutic Option for the Treatment of Non-Cancer Skin",
+      "36830042: Cannabidiol: Bridge between Antioxidant Effect, Cellular Protection, and Cognitive and Phy",
+      "30845666: Cannabinoid Signaling in the Skin: Therapeutic Potential of the \"C(ut)annabinoid\" System.",
+      "33375539: (Endo)Cannabinoids and Gynaecological Cancers."
+    ]
+  },
+  {
+    "query_id": "15_ABHD12B_sodium_human",
+    "terms": [
+      "ABHD12B",
+      "sodium",
+      "human"
+    ],
+    "pubmed_count": 0,
+    "pubmed_ids": [],
+    "pmc_fulltext_count": 27,
+    "pmc_titles": [
+      "PMC12826729: Association of DNA methylation and musculoskeletal spinal pain at four timepoints during a",
+      "PMC13404626: Periodontal health and disease: The contribution of genetics.",
+      "PMC13400667: Demographic factors associated with skin barrier function in a large population-based stud",
+      "PMC13193207: Longitudinal Multi-Omics Profiling of Aqueous Humor Implicates GALNS Depletion as a Pro-Fi",
+      "PMC12171883: Dehydrozingerone Improves Mood and Memory in Diabetic Mice via Modulating Core Neuroimmune"
+    ],
+    "europepmc_count": 24,
+    "europepmc_titles": [
+      "38410598: Serum proteomics identifies novel diagnostic biomarkers for asthma in preschool children.",
+      "38472852: Characterization of the Effects of Low-Sodium Salt Substitution on Sensory Quality, Protei",
+      "42149029: Longitudinal Multi-Omics Profiling of Aqueous Humor Implicates GALNS Depletion as a Pro-Fi",
+      "41362942: Association of DNA methylation and musculoskeletal spinal pain at four timepoints during a",
+      "42502361: Demographic factors associated with skin barrier function in a large population-based stud"
+    ]
+  }
+]

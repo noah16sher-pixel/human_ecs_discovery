@@ -1,0 +1,1016 @@
+[
+  {
+    "query_id": "ABHD6_liver_transaminase_statin",
+    "checks": [
+      {
+        "terms": [
+          "ABHD6",
+          "aminotransferase"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 57,
+        "pmc_ids": [
+          "12588390",
+          "13706789",
+          "13685717",
+          "13550056",
+          "13476560",
+          "13031764",
+          "12865325",
+          "11711725",
+          "12429087",
+          "12419134"
+        ],
+        "europepmc_count": null,
+        "europepmc_status": "GET failed after 2 attempts for https://www.ebi.ac.uk/europepmc/webservices/rest/search: HTTPSConnec"
+      },
+      {
+        "terms": [
+          "ABHD6",
+          "AST",
+          "ALT"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 40,
+        "pmc_ids": [
+          "12588390",
+          "13706789",
+          "13685717",
+          "13476560",
+          "13031764",
+          "11711725",
+          "12451981",
+          "12180282",
+          "12158761",
+          "12142885"
+        ],
+        "europepmc_count": null,
+        "europepmc_status": "GET failed after 2 attempts for https://www.ebi.ac.uk/europepmc/webservices/rest/search: HTTPSConnec"
+      },
+      {
+        "terms": [
+          "ABHD6",
+          "statin"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 19,
+        "pmc_ids": [
+          "13722702",
+          "12588390",
+          "13631500",
+          "13432406",
+          "11729006",
+          "11586377",
+          "11404706",
+          "8345128",
+          "7590081",
+          "6973114"
+        ],
+        "europepmc_count": 19,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "DAGLB_HDL_cholesterol",
+    "checks": [
+      {
+        "terms": [
+          "DAGLB",
+          "HDL"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "29476167"
+        ],
+        "pmc_fulltext_count": 45,
+        "pmc_ids": [
+          "13440580",
+          "12821297",
+          "12695578",
+          "12480102",
+          "11816201",
+          "11754138",
+          "10843644",
+          "11314389",
+          "10801893",
+          "10899687"
+        ],
+        "europepmc_count": null,
+        "europepmc_status": "GET failed after 2 attempts for https://www.ebi.ac.uk/europepmc/webservices/rest/search: HTTPSConnec"
+      },
+      {
+        "terms": [
+          "DAGLB",
+          "apolipoprotein A1"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 2,
+        "pmc_ids": [
+          "6214003",
+          "5457620"
+        ],
+        "europepmc_count": 2,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "DAGLB",
+          "ulcerative colitis"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "22879519"
+        ],
+        "pmc_fulltext_count": 24,
+        "pmc_ids": [
+          "13848723",
+          "13566998",
+          "13500294",
+          "13011961",
+          "11925478",
+          "12979485",
+          "12906222",
+          "12429087",
+          "10689720",
+          "11594817"
+        ],
+        "europepmc_count": 19,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "DAGLB_ABCC4_microglia",
+    "checks": [
+      {
+        "terms": [
+          "DAGLB",
+          "ABCC4"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 8,
+        "pmc_ids": [
+          "13192958",
+          "10488017",
+          "10411578",
+          "8967306",
+          "8407042",
+          "6896012",
+          "3186346",
+          "2846935"
+        ],
+        "europepmc_count": 10,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "DAGLB",
+          "MRP4"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 0,
+        "pmc_ids": [],
+        "europepmc_count": 0,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "DAGLB",
+          "VPS13D"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 3,
+        "pmc_ids": [
+          "12086457",
+          "8967306",
+          "8442249"
+        ],
+        "europepmc_count": 5,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "ABHD6_GPR155_LYCHOS",
+    "checks": [
+      {
+        "terms": [
+          "ABHD6",
+          "GPR155"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 5,
+        "pmc_ids": [
+          "13722702",
+          "10775894",
+          "4773048",
+          "3740285",
+          "3526425"
+        ],
+        "europepmc_count": 5,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "ABHD6",
+          "LYCHOS"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 0,
+        "pmc_ids": [],
+        "europepmc_count": 0,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "ABHD12_SLC22A23_brain",
+    "checks": [
+      {
+        "terms": [
+          "ABHD12",
+          "SLC22A23"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 3,
+        "pmc_ids": [
+          "11622404",
+          "10799395",
+          "8967306"
+        ],
+        "europepmc_count": 4,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "ABHD12",
+          "C1orf115"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 1,
+        "pmc_ids": [
+          "10722205"
+        ],
+        "europepmc_count": 1,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "ABHD12",
+          "RAB12"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "20706620"
+        ],
+        "pmc_fulltext_count": 6,
+        "pmc_ids": [
+          "12548577",
+          "8967306",
+          "6036478",
+          "5863072",
+          "4716057",
+          "2918356"
+        ],
+        "europepmc_count": 8,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "ABHD12_SLC45A4_ACOT7",
+    "checks": [
+      {
+        "terms": [
+          "ABHD12",
+          "SLC45A4"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 3,
+        "pmc_ids": [
+          "12983607",
+          "9245467",
+          "8967306"
+        ],
+        "europepmc_count": 4,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "ABHD12",
+          "ACOT7"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 13,
+        "pmc_ids": [
+          "13557691",
+          "13336989",
+          "13315908",
+          "13075117",
+          "12548577",
+          "9245467",
+          "8967306",
+          "8284262",
+          "7762487",
+          "6214003"
+        ],
+        "europepmc_count": 14,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "ABHD12",
+          "PNPLA6"
+        ],
+        "pubmed_count": 2,
+        "pubmed_ids": [
+          "38891946",
+          "25178427"
+        ],
+        "pmc_fulltext_count": 64,
+        "pmc_ids": [
+          "13620184",
+          "13613033",
+          "13360052",
+          "13224342",
+          "12983607",
+          "12653159",
+          "12575013",
+          "12503864",
+          "12456923",
+          "12300967"
+        ],
+        "europepmc_count": 68,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "FAAH_SLC38A10",
+    "checks": [
+      {
+        "terms": [
+          "FAAH",
+          "SLC38A10"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 2,
+        "pmc_ids": [
+          "6576755",
+          "6560109"
+        ],
+        "europepmc_count": 3,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "GDE1_ABHD15_FAM20B",
+    "checks": [
+      {
+        "terms": [
+          "GDE1",
+          "ABHD15"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 3,
+        "pmc_ids": [
+          "12983607",
+          "11314389",
+          "6607516"
+        ],
+        "europepmc_count": 4,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "GDE1",
+          "FAM20B"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 3,
+        "pmc_ids": [
+          "13072421",
+          "8967306",
+          "8288002"
+        ],
+        "europepmc_count": 3,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "GDE1",
+          "SLCO3A1"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 5,
+        "pmc_ids": [
+          "13003858",
+          "12983607",
+          "11405758",
+          "10769259",
+          "8967306"
+        ],
+        "europepmc_count": 5,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "NAPEPLD_NAAA_GRAMD",
+    "checks": [
+      {
+        "terms": [
+          "NAPEPLD",
+          "GRAMD2B"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 1,
+        "pmc_ids": [
+          "6287415"
+        ],
+        "europepmc_count": 1,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "NAAA",
+          "GRAMD1C"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 6,
+        "pmc_ids": [
+          "12983607",
+          "12905109",
+          "12519442",
+          "9201719",
+          "7032534",
+          "3032834"
+        ],
+        "europepmc_count": 10,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "NAAA",
+          "GPR155"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 6,
+        "pmc_ids": [
+          "11075146",
+          "9542162",
+          "8292131",
+          "5661823",
+          "3907060",
+          "3032834"
+        ],
+        "europepmc_count": 6,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "ABHD12B_sodium_CRC",
+    "checks": [
+      {
+        "terms": [
+          "ABHD12B",
+          "sodium"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "38472852"
+        ],
+        "pmc_fulltext_count": 27,
+        "pmc_ids": [
+          "12826729",
+          "13404626",
+          "13400667",
+          "13193207",
+          "12171883",
+          "12492533",
+          "10786797",
+          "10930988",
+          "10894366",
+          "9928961"
+        ],
+        "europepmc_count": 27,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "ABHD12B",
+          "colorectal"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "35126454"
+        ],
+        "pmc_fulltext_count": 29,
+        "pmc_ids": [
+          "13625376",
+          "13492055",
+          "12906146",
+          "12558462",
+          "12154108",
+          "11755807",
+          "11733264",
+          "10777674",
+          "11159120",
+          "11053150"
+        ],
+        "europepmc_count": 24,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "GPR6_cystatin_C_renal",
+    "checks": [
+      {
+        "terms": [
+          "GPR6",
+          "cystatin C"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 4,
+        "pmc_ids": [
+          "13494238",
+          "10995452",
+          "9714399",
+          "7115095"
+        ],
+        "europepmc_count": 2,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "GPR6",
+          "kidney"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "19059244"
+        ],
+        "pmc_fulltext_count": 152,
+        "pmc_ids": [
+          "13842660",
+          "13834916",
+          "13825185",
+          "13780574",
+          "13695117",
+          "13494238",
+          "13472643",
+          "13464049",
+          "13453295",
+          "13430022"
+        ],
+        "europepmc_count": 107,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "FAAH2_hypertension_hemoglobin",
+    "checks": [
+      {
+        "terms": [
+          "FAAH2",
+          "hypertension"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 33,
+        "pmc_ids": [
+          "13600778",
+          "13317154",
+          "13073326",
+          "13033329",
+          "12898381",
+          "12614630",
+          "12692040",
+          "11627190",
+          "12626602",
+          "11560503"
+        ],
+        "europepmc_count": 28,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "FAAH2",
+          "hemoglobin"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 14,
+        "pmc_ids": [
+          "13163273",
+          "12718117",
+          "11627190",
+          "11627200",
+          "12525543",
+          "11759047",
+          "11755635",
+          "9729955",
+          "8506032",
+          "8175442"
+        ],
+        "europepmc_count": 15,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "FAAH2",
+          "erythrocyte"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 4,
+        "pmc_ids": [
+          "13600778",
+          "11627190",
+          "7054450",
+          "4741622"
+        ],
+        "europepmc_count": 4,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "GDPD1_ether_phospholipid_leukocyte",
+    "checks": [
+      {
+        "terms": [
+          "GDPD1",
+          "plasmalogen"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 0,
+        "pmc_ids": [],
+        "europepmc_count": 1,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "GDPD1",
+          "ether phospholipid"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 2,
+        "pmc_ids": [
+          "4126590",
+          "2931488"
+        ],
+        "europepmc_count": 1,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "GDPD1",
+          "leukocyte"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 30,
+        "pmc_ids": [
+          "13831947",
+          "13115867",
+          "13075758",
+          "12527973",
+          "11987210",
+          "11839773",
+          "11284818",
+          "11367571",
+          "10535929",
+          "9959255"
+        ],
+        "europepmc_count": 64,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "CYP2J2_hemolytic_anemia",
+    "checks": [
+      {
+        "terms": [
+          "CYP2J2",
+          "hemolytic anemia"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 19,
+        "pmc_ids": [
+          "12588390",
+          "12521184",
+          "11771725",
+          "11380948",
+          "11226858",
+          "11044586",
+          "9961538",
+          "9928209",
+          "9866503",
+          "9231173"
+        ],
+        "europepmc_count": 46,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "CYP2J2",
+          "erythrocyte"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "32486275"
+        ],
+        "pmc_fulltext_count": 116,
+        "pmc_ids": [
+          "13763962",
+          "12588390",
+          "13608412",
+          "13551810",
+          "13544208",
+          "13498609",
+          "13463405",
+          "13426262",
+          "12955355",
+          "12943793"
+        ],
+        "europepmc_count": 139,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "Podocyte_NAE_TRPV1_PPARA",
+    "checks": [
+      {
+        "terms": [
+          "podocyte",
+          "NAPEPLD"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 3,
+        "pmc_ids": [
+          "13367441",
+          "9897549",
+          "3111376"
+        ],
+        "europepmc_count": 10,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "podocyte",
+          "TRPV1",
+          "PPARA"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 9,
+        "pmc_ids": [
+          "12588390",
+          "13555723",
+          "12822352",
+          "12372503",
+          "11668801",
+          "9942936",
+          "9184717",
+          "8430689",
+          "5350815"
+        ],
+        "europepmc_count": 12,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "podocyte",
+          "anandamide"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "27189966"
+        ],
+        "pmc_fulltext_count": 117,
+        "pmc_ids": [
+          "13817259",
+          "13806764",
+          "13764857",
+          "13746898",
+          "13453295",
+          "13422219",
+          "13316429",
+          "13316353",
+          "13255593",
+          "12812431"
+        ],
+        "europepmc_count": 66,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "AD_artery_endothelial_NAE",
+    "checks": [
+      {
+        "terms": [
+          "Alzheimer",
+          "endothelial",
+          "NAPEPLD"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 6,
+        "pmc_ids": [
+          "12652644",
+          "12472782",
+          "10252316",
+          "8416403",
+          "6863402",
+          "2997345"
+        ],
+        "europepmc_count": 14,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "Alzheimer",
+          "endothelial",
+          "FAAH"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 241,
+        "pmc_ids": [
+          "13800485",
+          "13764453",
+          "13708539",
+          "13674335",
+          "13647724",
+          "13097789",
+          "13369014",
+          "13332470",
+          "13310587",
+          "13253529"
+        ],
+        "europepmc_count": null,
+        "europepmc_status": "GET failed after 2 attempts for https://www.ebi.ac.uk/europepmc/webservices/rest/search: HTTPSConnec"
+      }
+    ]
+  },
+  {
+    "query_id": "Myeloma_plasma_GPR55",
+    "checks": [
+      {
+        "terms": [
+          "myeloma",
+          "GPR55"
+        ],
+        "pubmed_count": 0,
+        "pubmed_ids": [],
+        "pmc_fulltext_count": 175,
+        "pmc_ids": [
+          "13853901",
+          "13842660",
+          "13830625",
+          "13788168",
+          "13658078",
+          "13653717",
+          "13604820",
+          "13565641",
+          "13552696",
+          "13540699"
+        ],
+        "europepmc_count": 111,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "plasma cell",
+          "GPR55"
+        ],
+        "pubmed_count": 1,
+        "pubmed_ids": [
+          "36523570"
+        ],
+        "pmc_fulltext_count": 49,
+        "pmc_ids": [
+          "13825580",
+          "13820038",
+          "13788168",
+          "13731657",
+          "13711641",
+          "13695653",
+          "13681195",
+          "13609727",
+          "13520965",
+          "13428302"
+        ],
+        "europepmc_count": 37,
+        "europepmc_status": "ok"
+      }
+    ]
+  },
+  {
+    "query_id": "CNR1_obesity_benchmark",
+    "checks": [
+      {
+        "terms": [
+          "CNR1",
+          "obesity"
+        ],
+        "pubmed_count": 76,
+        "pubmed_ids": [
+          "42950887",
+          "42197032",
+          "41883253",
+          "41745574",
+          "39702649",
+          "39125390",
+          "38968406",
+          "38575140",
+          "38246999",
+          "37167150"
+        ],
+        "pmc_fulltext_count": 1527,
+        "pmc_ids": [
+          "13852862",
+          "13849402",
+          "13826661",
+          "13823529",
+          "13816222",
+          "13809323",
+          "13803651",
+          "13789176",
+          "13781014",
+          "13760204"
+        ],
+        "europepmc_count": 1962,
+        "europepmc_status": "ok"
+      },
+      {
+        "terms": [
+          "FAAH",
+          "anxiety"
+        ],
+        "pubmed_count": 232,
+        "pubmed_ids": [
+          "43150725",
+          "42943271",
+          "42862946",
+          "42615850",
+          "42475352",
+          "42269804",
+          "42209468",
+          "42193293",
+          "42192813",
+          "42135911"
+        ],
+        "pmc_fulltext_count": 3569,
+        "pmc_ids": [
+          "13848839",
+          "13845467",
+          "13843519",
+          "13842311",
+          "13842253",
+          "13834051",
+          "13821434",
+          "13809323",
+          "13552490",
+          "13806334"
+        ],
+        "europepmc_count": 2697,
+        "europepmc_status": "ok"
+      }
+    ]
+  }
+]

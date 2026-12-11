@@ -1,0 +1,117 @@
+{
+  "census": {
+    "census_version": "2025-11-08",
+    "stable_build": "2025-11-08",
+    "latest_build": "2025-11-17",
+    "missing_symbols": [],
+    "unmapped_tissues": [
+      "abdomen",
+      "embryo",
+      "yolk sac",
+      "neck",
+      "chest wall",
+      "chest",
+      "head"
+    ],
+    "spatial_groups": 28
+  },
+  "opentargets": {
+    "data": {
+      "meta": {
+        "name": "Open Targets platform API 26.12.0",
+        "dataVersion": {
+          "year": "26",
+          "month": "12",
+          "revision": ""
+        }
+      },
+      "target": {
+        "id": "ENSG00000117480",
+        "approvedSymbol": "FAAH",
+        "associatedDiseases": {
+          "count": 457,
+          "rows": [
+            {
+              "score": 0.6092459277252391,
+              "disease": {
+                "id": "HP_0012531",
+                "name": "Pain"
+              }
+            },
+            {
+              "score": 0.6062933313401031,
+              "disease": {
+                "id": "HP_0002315",
+                "name": "Headache"
+              }
+            },
+            {
+              "score": 0.6022848395156459,
+              "disease": {
+                "id": "HP_0001742",
+                "name": "Nasal congestion"
+              }
+            }
+          ]
+        },
+        "credibleSets": {
+          "count": 436,
+          "rows": [
+            {
+              "credibleSetId": "e9cb2578428425e30ab17810ae01fffc",
+              "studyId": "qts000015_qtd000132_gtex_v10_exon_artery_aorta_ensg00000117480_16_1_46402091_46402204",
+              "studyType": "eqtl",
+              "leadPValueMantissa": 1.190999984741211,
+              "leadPValueExponent": -8,
+              "l2GPredictions": {
+                "rows": []
+              }
+            },
+            {
+              "credibleSetId": "2220a3c2fb4c711e9eec652e7326df5c",
+              "studyId": "qts000015_qtd000132_gtex_v10_exon_artery_aorta_ensg00000117480_16_1_46402091_46402204",
+              "studyType": "eqtl",
+              "leadPValueMantissa": 2.26200008392334,
+              "leadPValueExponent": -13,
+              "l2GPredictions": {
+                "rows": []
+              }
+            },
+            {
+              "credibleSetId": "793fb78014c1e8ab7877c42e9d3cb5c8",
+              "studyId": "qts000015_qtd000131_gtex_v10_ge_artery_aorta_ensg00000117480",
+              "studyType": "eqtl",
+              "leadPValueMantissa": 9.901000022888184,
+              "leadPValueExponent": -15,
+              "l2GPredictions": {
+                "rows": []
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "external_apis": {
+    "gtex_gene_status": 200,
+    "gtex_faah_gencode": "ENSG00000117480.15",
+    "gtex_eqtl_status": 200,
+    "gtex_eqtl_sample_count": 5,
+    "chembl_status": 200,
+    "pharos_status": 200,
+    "pharos_faah": {
+      "sym": "FAAH",
+      "name": "Fatty-acid amide hydrolase 1",
+      "tdl": "Tchem",
+      "fam": "Enzyme"
+    },
+    "string_status": 200,
+    "string_edges": 3,
+    "uniprot_status": 200,
+    "europepmc_status": 200,
+    "europepmc_faah2_hits": 189,
+    "pubmed_status": 200,
+    "pubmed_faah2_hits": "25"
+  },
+  "elapsed_sec": 16.89
+}

@@ -1,0 +1,71 @@
+tissue_general,n_cells,n_datasets,n_donors,n_diseases,organ_system
+brain,28967109,206,2686,127,01_nervous
+blood,25872063,85,3157,20,05_immune
+eye,7865705,38,376,5,11_sensory
+lung,6167731,45,1029,25,03_respiratory
+breast,3382863,17,483,10,07_reproductive
+heart,3104821,20,353,13,04_cardiovascular
+lymph node,1766794,18,355,10,05_immune
+liver,1625338,33,242,13,02_digestive
+kidney,1463942,24,269,11,06_urinary
+small intestine,1434955,22,244,7,02_digestive
+bone marrow,915689,18,211,6,05_immune
+colon,890135,22,227,12,02_digestive
+skin of body,844129,15,338,9,10_integumentary_adipose
+central nervous system,742873,4,89,1,01_nervous
+endocrine gland,701254,10,63,1,08_endocrine
+respiratory system,609924,26,151,4,03_respiratory
+musculature,607872,10,85,3,09_musculoskeletal
+placenta,605190,6,87,4,07_reproductive
+pancreas,604918,10,125,4,02_digestive
+spleen,577677,7,58,1,05_immune
+stomach,557791,8,141,5,02_digestive
+adrenal gland,555767,6,31,5,08_endocrine
+large intestine,475457,12,91,7,02_digestive
+uterus,467604,6,44,2,07_reproductive
+adipose tissue,458002,7,62,1,10_integumentary_adipose
+abdomen,429769,3,48,3,UNMAPPED
+embryo,400545,9,27,1,UNMAPPED
+vasculature,374949,6,74,4,04_cardiovascular
+intestine,374931,10,61,8,02_digestive
+ovary,373467,10,52,3,07_reproductive
+reproductive system,364425,3,52,1,07_reproductive
+nose,354675,4,115,3,03_respiratory
+exocrine gland,273195,7,51,5,08_endocrine
+fallopian tube,251233,6,28,3,07_reproductive
+omentum,222303,3,42,2,02_digestive
+prostate gland,215280,7,43,3,07_reproductive
+esophagus,178410,6,29,2,02_digestive
+digestive system,175292,6,96,6,02_digestive
+cortex,149766,1,8,1,01_nervous
+mucosa,136565,5,60,3,10_integumentary_adipose
+axilla,94151,3,9,2,10_integumentary_adipose
+pleural fluid,90989,4,18,5,03_respiratory
+hindlimb,86972,1,18,1,09_musculoskeletal
+bladder organ,75433,2,9,1,06_urinary
+cerebrospinal fluid,72695,1,16,4,01_nervous
+skeletal system,67995,7,21,6,09_musculoskeletal
+yolk sac,56706,1,5,1,UNMAPPED
+immune system,49874,2,7,1,05_immune
+spinal cord,49756,3,21,1,01_nervous
+milk,48478,1,15,1,07_reproductive
+ureter,43728,3,11,1,06_urinary
+forelimb,38983,1,7,1,09_musculoskeletal
+tongue,38754,1,5,1,02_digestive
+urinary bladder,36100,4,2,2,06_urinary
+lamina propria,23687,1,5,1,02_digestive
+testis,20724,2,3,1,07_reproductive
+neck,20201,2,4,2,UNMAPPED
+chest wall,20144,2,4,2,UNMAPPED
+gallbladder,19800,2,5,1,02_digestive
+pleura,19695,1,1,1,03_respiratory
+chest,15413,1,1,1,UNMAPPED
+saliva,14502,1,11,1,02_digestive
+esophagogastric junction,12771,1,8,1,02_digestive
+tendon of semitendinosus,10533,1,4,1,09_musculoskeletal
+paracolic gutter,8012,1,1,1,02_digestive
+head,6801,1,1,1,UNMAPPED
+scalp,3029,1,2,1,10_integumentary_adipose
+sensory system,2397,1,1,1,11_sensory
+nervous system,1837,1,6,1,01_nervous
+peripheral nervous system,658,1,2,1,01_nervous

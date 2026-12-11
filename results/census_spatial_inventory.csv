@@ -1,0 +1,29 @@
+assay,tissue_general,is_primary_data,n_cells,n_datasets,n_donors
+Slide-seqV2,kidney,True,957721,46,12
+Visium Spatial Gene Expression V1,heart,True,349440,70,32
+Slide-seqV2,lymph node,True,246056,8,2
+Slide-seqV2,lung,True,200394,7,1
+Visium Spatial Gene Expression V1,breast,True,159744,32,28
+Visium Spatial Gene Expression V1,endocrine gland,True,154752,31,13
+Visium Spatial Gene Expression V1,skin of body,True,124800,25,20
+Visium Spatial Gene Expression V1,exocrine gland,True,119808,24,66
+Slide-seqV2,liver,True,103236,10,10
+Visium Spatial Gene Expression V1,kidney,True,79872,16,8
+Visium Spatial Gene Expression V1,lung,True,74880,15,13
+Visium Spatial Gene Expression V1,colon,True,69888,14,8
+Slide-seqV2,axilla,True,66262,3,3
+Visium Spatial Gene Expression V1,respiratory system,True,59904,12,4
+Visium Spatial Gene Expression V1,liver,True,54912,11,4
+Visium Spatial Gene Expression V1,hindlimb,True,39936,8,10
+Visium Spatial Gene Expression V1,placenta,True,39936,8,3
+Slide-seqV2,immune system,True,26917,1,1
+Visium Spatial Gene Expression V1,large intestine,True,19968,4,2
+Visium Spatial Gene Expression V1,spleen,True,19968,4,2
+Visium Spatial Gene Expression V1,inguinal part of abdomen,True,14976,3,2
+Slide-seqV2,heart,True,12744,1,1
+Visium Spatial Gene Expression V1,intestine,True,9984,2,1
+Visium Spatial Gene Expression V1,small intestine,True,9984,2,1
+Slide-seqV2,chest wall,True,9362,1,1
+Slide-seqV2,vasculature,True,6142,1,1
+Slide-seqV2,breast,True,5833,1,1
+Visium Spatial Gene Expression V1,skeletal system,True,4992,1,1
